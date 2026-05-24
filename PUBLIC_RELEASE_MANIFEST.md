@@ -37,4 +37,14 @@ Clean public repository with no private Git history.
 
 ## Status
 
-PUBLIC_CLEAN_REPO_READY_TO_CREATE
+PUBLIC_CLEAN_REPO_CREATED
+
+## Public repository status
+
+The clean public repository has been created successfully.
+
+- Public repository: `mffdeo/defensive-cybersecurity-skills`
+- Public Git history: clean initial history
+- Private curation history: excluded
+- Public skill count: 50
+- Status: PUBLIC_CLEAN_REPO_CREATED
