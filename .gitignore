@@ -1,0 +1,40 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python/cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node/cache
+node_modules/
+.next/
+dist/
+build/
+
+# Env/secrets
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Private/unsafe material must never be committed
+_quarantine/
+private/
+_private/
+raw/
+_raw/
+original/
+originals/
+unsafe/
+offensive/
+red-team/
+exploits/
+payloads/
+malware/
